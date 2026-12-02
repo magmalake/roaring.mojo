@@ -1,6 +1,6 @@
 [workspace]
 name = "roaring"
-version = "0.2.2"
+version = "0.2.3"
 authors = ["Marius S <39998+winding-lines@users.noreply.github.com>"]
 description = "Pure-Mojo Roaring bitmaps (32-bit and 64-bit) with portable serialization and Apache Iceberg deletion-vector framing."
 preview = ["pixi-build"]
@@ -35,7 +35,7 @@ bench = ["bench"]
 # ── pixi-build: consumable as a pixi source dependency ──────────────────────
 [package]
 name = "roaring-mojo"
-version = "0.2.2"
+version = "0.2.3"
 
 [package.build]
 backend = { name = "pixi-build-mojo", version = "0.*" }
@@ -62,4 +62,4 @@ mojo-compiler = "==1.3.0.dev2026120205"
 # Added by `pixi shelf add lint-mojo`: the linter comes from GitHub as a pixi
 # source dependency pinned at the revision mojoshelf published, and builds
 # the `mojolint` executable into every environment next to mojo-lsp-server.
-lint-mojo = { git = "https://github.com/magmalake/lint.mojo.git", rev = "1eb32b9d4ccf9c730007197a970353c0d3661c70" }
+lint-mojo = { git = "https://github.com/magmalake/lint.mojo.git", rev = "13fa52fc3a17d0e89939e6fad1dce577c876a5a6" }
