@@ -307,9 +307,9 @@ def test_binops_across_representations() raises:
     assert_true(inter.contains(4999))
     assert_false(inter.contains(5000))
 
-    var union = Bitmap32.or_(a, b)
-    assert_equal(union.cardinality(), 5001)
-    assert_true(union.contains(5000))
+    var joined = Bitmap32.or_(a, b)
+    assert_equal(joined.cardinality(), 5001)
+    assert_true(joined.contains(5000))
 
 
 # ── portable round trips ─────────────────────────────────────────────────
