@@ -47,7 +47,7 @@
       "physical_cores": 2,
       "logical_cores": 4,
       "performance_cores": 2,
-      "memory_bytes": 16759443456,
+      "memory_bytes": 16759398400,
       "accelerator": false
     },
     "linux-x86_64-intel-r-xeon-r-platinum-8370c-cpu-2-80ghz-2c": {
@@ -72,6 +72,85 @@
     }
   },
   "runs": [
+    {
+      "commit": "a09afd23123dcddf2d324a58ec1ada625cbb4f65",
+      "short_commit": "a09afd2",
+      "timestamp": "2026-12-26T18:00:34Z",
+      "ref": "main",
+      "host": "linux-x86_64-amd-epyc-9v45-96-core-processor-2c",
+      "config": {
+        "min_runtime_secs": 1.0,
+        "num_warmup_iters": 2,
+        "num_repetitions": 3,
+        "max_iters": 100000000,
+        "max_samples": 20000,
+        "resolution_factor": 100,
+        "timer_resolution_ns": 20.6953125,
+        "force_batched": false,
+        "recheck": true,
+        "stability_tolerance": 0.05,
+        "reference_reps": 1210
+      },
+      "results": {
+        "bench_add": {
+          "mean_ns": 2815584866.0,
+          "min_ns": 2751905660.0,
+          "max_ns": 2867972834.0,
+          "median_ns": 2826876104.0,
+          "stddev_ns": 58851646.21118131,
+          "p50_ns": 2826876104.0,
+          "p90_ns": 2859753488.0,
+          "p99_ns": 2867150899.4,
+          "sampling": "per-iteration",
+          "samples": 3,
+          "samples_seen": 3,
+          "iters": 1,
+          "reps": 3,
+          "throughput": 0.0035516599484378673,
+          "throughput_unit": "GElems/s",
+          "throughput_metric": "elements",
+          "throughput_count": 10000000
+        },
+        "bench_serialize_portable": {
+          "mean_ns": 34678785.67619047,
+          "min_ns": 32750043.0,
+          "max_ns": 40863439.0,
+          "median_ns": 34502556.0,
+          "stddev_ns": 1308469.0686538063,
+          "p50_ns": 34502556.0,
+          "p90_ns": 35687843.6,
+          "p99_ns": 40799397.31999999,
+          "sampling": "per-iteration",
+          "samples": 105,
+          "samples_seen": 105,
+          "iters": 35,
+          "reps": 3,
+          "throughput": 0.5911621644259387,
+          "throughput_unit": "GB/s",
+          "throughput_metric": "bytes",
+          "throughput_count": 20500786
+        },
+        "bench_deserialize_portable": {
+          "mean_ns": 62202720.491228074,
+          "min_ns": 59524512.0,
+          "max_ns": 65175760.0,
+          "median_ns": 62263452.0,
+          "stddev_ns": 1096997.2725576381,
+          "p50_ns": 62263452.0,
+          "p90_ns": 63702347.4,
+          "p99_ns": 64576949.199999996,
+          "sampling": "per-iteration",
+          "samples": 57,
+          "samples_seen": 57,
+          "iters": 19,
+          "reps": 3,
+          "throughput": 0.3295802151111872,
+          "throughput_unit": "GB/s",
+          "throughput_metric": "bytes",
+          "throughput_count": 20500786
+        }
+      }
+    },
     {
       "commit": "3acc56aec844415d279fc495ef3f3dfa64a38990",
       "short_commit": "3acc56a",
