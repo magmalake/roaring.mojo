@@ -36,6 +36,11 @@ bench = ["bench"]
 [package]
 name = "roaring-mojo"
 version = "0.2.5"
+description = "Pure-Mojo Roaring bitmaps (32-bit and 64-bit) with portable serialization and Apache Iceberg deletion-vector framing."
+homepage = "https://magmalake.dev"
+repository = "https://github.com/magmalake/roaring.mojo"
+license = "Apache-2.0"
+license-file = "LICENSE"
 
 [package.build]
 backend = { name = "pixi-build-mojo", version = "0.3.*" }
