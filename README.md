@@ -1,6 +1,6 @@
 # roaring.mojo
 
-[![mojoshelf](https://mojoshelf.org/badge/roaring-mojo.svg)](https://mojoshelf.org/tins/roaring-mojo) [![mojo nightly](https://mojoshelf.org/badge/roaring-mojo/nightly.svg)](https://mojoshelf.org/tins/roaring-mojo) [![Used by](https://mojourney.dev/badge/magmalake/roaring.mojo/used-by.svg)](https://mojourney.dev/repos/magmalake/roaring.mojo#used-by) [![Mojo version](https://mojourney.dev/badge/magmalake/roaring.mojo/mojo.svg)](https://mojourney.dev/repos/magmalake/roaring.mojo)
+[![Mojo Forge](https://img.shields.io/badge/Mojo_Forge-roaring-0ea5e9)](https://prefix.dev/channels/mojo-forge/packages/roaring) [![Used by](https://mojourney.dev/badge/magmalake/roaring.mojo/used-by.svg)](https://mojourney.dev/repos/magmalake/roaring.mojo#used-by) [![Mojo version](https://mojourney.dev/badge/magmalake/roaring.mojo/mojo.svg)](https://mojourney.dev/repos/magmalake/roaring.mojo)
 
 > Part of [**magmalake**](https://magmalake.org) — data lake building blocks in Mojo.
 
@@ -13,13 +13,16 @@ around a system zlib or another Mojo package.
 
 ## Install
 
+`roaring` is on [Mojo Forge](https://forge.mojolang.org), prebuilt for macOS (Apple silicon) and Linux (x86-64). It needs exactly Mojo 1.3.0:
+
 ```sh
-pixi shelf add roaring-mojo
+pixi init app -c conda-forge -c https://conda.modular.com/max -c https://forge.mojolang.org && cd app
+pixi add "mojo-compiler==1.3.0" "https://forge.mojolang.org::roaring"
 ```
 
-Working with a coding agent? `npx skills add mojoshelf/mojoshelf --skill mojoshelf-consume --yes` teaches it to find and install tins itself — it installs the `shelf` CLI too.
-
-That resolves the tin from [mojoshelf](https://mojoshelf.org) and adds it — along with the tins it depends on — as **pixi git source dependencies**. magmalake tins are not published to a conda channel, so `pixi add roaring-mojo` will not find them.
+[mojoshelf](https://mojoshelf.org) has `roaring-mojo` 0.2.5, which `pixi shelf add roaring-mojo`
+builds from source. Use one or the other in a project: they install
+the same files.
 
 ## Why this exists
 
