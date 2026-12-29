@@ -20,10 +20,6 @@ pixi init app -c conda-forge -c https://conda.modular.com/max -c https://forge.m
 pixi add "mojo-compiler==1.3.0" "https://forge.mojolang.org::roaring"
 ```
 
-[mojoshelf](https://mojoshelf.org) has `roaring-mojo` 0.2.5, which `pixi shelf add roaring-mojo`
-builds from source. Use one or the other in a project: they install
-the same files.
-
 ## Why this exists
 
 Apache Iceberg v3 [deletion
